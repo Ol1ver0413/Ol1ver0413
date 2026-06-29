@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Oliver Lin</h1>
+<h1 align="center">Hi 👋, I'm Yuzhe Lin</h1>
 
 <h3 align="center"><strong>🚀 A passionate AI Agent Developer/System Architect</strong></h3>
 
