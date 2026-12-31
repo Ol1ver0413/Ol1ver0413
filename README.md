@@ -4,6 +4,6 @@
 
 - 🛠️ Working on **Harness Engineering**, **Execution Sandboxes**, **Context Engineering**, and **Eval Benchmarks**.
 
-- 🌱 Exploring **Post-Training**, **Reinforcement Learning**, and **RL Environments**.
+- 🌱 Exploring **Post-Training** and **RL Environments**.
 
 - 📫 How to Reach Me 790221864@qq.com / yuzhelin0413@gmail.com
