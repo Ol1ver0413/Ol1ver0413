@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Yuzhe Lin</h1>
 
-<h3 align="center"><strong>🚀 Agent Harness Engineer — Building Execution Environments &amp; Evals for AI Agents</strong></h3>
+<h3 align="center"><strong>🚀 Agent Harness Engineer — Building Execution Environments &amp; Benchmarks for AI Agents</strong></h3>
 
-- 🛠️ Currently working on **Agent Harness**, **Execution Sandboxes**, and **Agent Evaluation**.
+- 🛠️ Currently working on **Agent Harness**, **Execution Sandboxes**, and **Agent Benchmarks**.
 
 - 🌱 Exploring **Post-Training**, **Reinforcement Learning**, and **Context Engineering**.
 
