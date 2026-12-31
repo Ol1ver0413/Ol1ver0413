@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 92" width="910" height="92">
+  <defs><style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}</style></defs>
+  <text x="10" y="32" font-size="18.5" font-weight="400" fill="#1F2328">🛠️ Working on</text>
+  <rect x="138" y="11" width="174" height="30" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="225.0" y="32" font-size="16" font-weight="600" text-anchor="middle" fill="#0F172A">Harness Engineering</text>
+  <text x="315" y="32" font-size="18.5" font-weight="400" fill="#1F2328">,</text>
+  <rect x="325" y="11" width="176" height="30" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="413.0" y="32" font-size="16" font-weight="600" text-anchor="middle" fill="#0F172A">Execution Sandboxes</text>
+  <text x="504" y="32" font-size="18.5" font-weight="400" fill="#1F2328">,</text>
+  <rect x="514" y="11" width="168" height="30" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="598.0" y="32" font-size="16" font-weight="600" text-anchor="middle" fill="#0F172A">Context Engineering</text>
+  <text x="685" y="32" font-size="18.5" font-weight="400" fill="#1F2328">, and</text>
+  <rect x="736" y="11" width="148" height="30" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="810.0" y="32" font-size="16" font-weight="600" text-anchor="middle" fill="#0F172A">Eval Benchmarks</text>
+  <text x="888" y="32" font-size="18.5" font-weight="400" fill="#1F2328">.</text>
+  <text x="10" y="76" font-size="18.5" font-weight="400" fill="#1F2328">🌱 Exploring</text>
+  <rect x="122" y="55" width="124" height="30" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="184.0" y="76" font-size="16" font-weight="600" text-anchor="middle" fill="#0F172A">Post-Training</text>
+  <text x="254" y="76" font-size="18.5" font-weight="400" fill="#1F2328">and</text>
+  <rect x="294" y="55" width="150" height="30" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="369.0" y="76" font-size="16" font-weight="600" text-anchor="middle" fill="#0F172A">RL Environments</text>
+  <text x="448" y="76" font-size="18.5" font-weight="400" fill="#1F2328">.</text>
+</svg>
